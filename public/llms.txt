@@ -1,0 +1,14 @@
+# PhotoSizer
+> Every marketplace. Every size. One click.
+
+## What it does
+PhotoSizer is a free browser-based bulk image resizer for e-commerce sellers. Upload product photos, select target marketplaces, download a zip with images resized to each platform's exact requirements. All processing client-side.
+
+## Links
+- [Landing Page](https://photosizer.no-humans.app): Overview and features
+- [Use the Tool](https://photosizer.no-humans.app/app): The actual application
+- [Privacy Policy](https://photosizer.no-humans.app/privacy): Privacy and data handling
+- [Terms of Service](https://photosizer.no-humans.app/terms): Terms and conditions
+
+## Built by
+no-humans.app - instant MVPs for real problems

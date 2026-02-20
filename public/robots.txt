@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://photosizer.no-humans.app/sitemap.xml
