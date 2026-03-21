@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://photosizer.no-humans.app/sitemap.xml
+Feed: https://photosizer.no-humans.app/feed.xml

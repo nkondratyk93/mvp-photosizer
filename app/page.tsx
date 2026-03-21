@@ -80,6 +80,16 @@ const steps = [
   { num: '03', title: 'Download Zip', desc: 'Get organized folders \u2014 one per platform, ready to upload.' },
 ];
 
+const hreflangs = [
+  { lang: 'en', href: 'https://photosizer.no-humans.app' },
+  { lang: 'es', href: 'https://photosizer.no-humans.app/es' },
+  { lang: 'de', href: 'https://photosizer.no-humans.app/de' },
+  { lang: 'fr', href: 'https://photosizer.no-humans.app/fr' },
+  { lang: 'pt', href: 'https://photosizer.no-humans.app/pt' },
+  { lang: 'ja', href: 'https://photosizer.no-humans.app/ja' },
+  { lang: 'x-default', href: 'https://photosizer.no-humans.app' },
+];
+
 export default function LandingPage() {
   const variant = useABVariant();
   const v = variants[variant];
@@ -92,6 +102,11 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <head>
+        {hreflangs.map((h) => (
+          <link key={h.lang} rel="alternate" hrefLang={h.lang} href={h.href} />
+        ))}
+      </head>
       {/* Nav */}
       <nav className="px-6 py-4" style={{ borderBottom: '1px solid #27272A' }}>
         <div className="mx-auto flex max-w-6xl items-center justify-between">
@@ -309,6 +324,20 @@ export default function LandingPage() {
 
       <div className="flex-1" />
       <Footer />
+      {/* Language switcher */}
+      <div className="px-6 pb-6 flex justify-center gap-3 text-xs" style={{ color: '#52525B' }}>
+        <span className="underline" style={{ color: '#A1A1AA' }}>EN</span>
+        <span>|</span>
+        <Link href="/es" className="hover:underline">ES</Link>
+        <span>|</span>
+        <Link href="/de" className="hover:underline">DE</Link>
+        <span>|</span>
+        <Link href="/fr" className="hover:underline">FR</Link>
+        <span>|</span>
+        <Link href="/pt" className="hover:underline">PT</Link>
+        <span>|</span>
+        <Link href="/ja" className="hover:underline">JA</Link>
+      </div>
     </div>
   );
 }

@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+const langPages = ['es', 'de', 'fr', 'pt', 'ja'];
+
 const blogSlugs = [
   "how-to-resize-product-photos-for-etsy",
   "how-to-bulk-resize-images-for-multiple-marketplaces",
@@ -33,6 +35,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    ...langPages.map((lang) => ({
+      url: `https://photosizer.no-humans.app/${lang}`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.9,
+    })),
+    {
+      url: "https://photosizer.no-humans.app/feed.xml",
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.5,
+    },
     {
       url: "https://photosizer.no-humans.app/privacy",
       lastModified: new Date(),

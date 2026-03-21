@@ -54,6 +54,17 @@ export default async function BlogArticle({
     notFound();
   }
 
+  const faqJsonLd = slug === "photosizer-vs-birme-vs-bulkresizephotos" ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Which is the best free bulk image resizer for e-commerce?", "acceptedAnswer": {"@type": "Answer", "text": "PhotoSizer is the best free option for e-commerce sellers because it has built-in marketplace presets for Etsy, Amazon, Shopify, eBay, Walmart, and Poshmark. Unlike generic resizers, it knows each platform's exact requirements."}},
+      {"@type": "Question", "name": "Is PhotoSizer really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, PhotoSizer is 100% free with no signup required. All image processing happens in your browser — your photos never leave your device."}},
+      {"@type": "Question", "name": "Does PhotoSizer work with Etsy product photos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. PhotoSizer has a dedicated Etsy preset that automatically resizes your photos to Etsy's recommended 2000x2000px square format with smart fill options for non-square images."}},
+      {"@type": "Question", "name": "Can I resize photos for multiple marketplaces at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Upload your photos once, select multiple marketplace presets, and download a zip file with perfectly sized images organized by platform."}}
+    ]
+  } : null;
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -84,6 +95,12 @@ export default async function BlogArticle({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {faqJsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          />
+        )}
       </head>
 
       <header className="px-6 py-6">
@@ -126,6 +143,40 @@ export default async function BlogArticle({
           </h1>
 
           <ArticleBody content={content} />
+
+          {/* Cross-links: More tools */}
+          <section className="mt-12 pt-8" style={{ borderTop: '1px solid #27272A' }}>
+            <h3 className="text-lg font-semibold mb-4" style={{ fontFamily: 'var(--font-display), sans-serif' }}>More free tools from no-humans.app</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <a
+                href="https://dev-expense-tracker.no-humans.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-3 rounded-sm text-sm font-medium transition-colors hover:opacity-90"
+                style={{ backgroundColor: '#18181B', border: '1px solid #27272A', color: '#D4D4D8' }}
+              >
+                💸 DevExpenses — Track dev project costs
+              </a>
+              <a
+                href="https://punchclock.no-humans.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-3 rounded-sm text-sm font-medium transition-colors hover:opacity-90"
+                style={{ backgroundColor: '#18181B', border: '1px solid #27272A', color: '#D4D4D8' }}
+              >
+                ⏱ PunchClock — Time tracker for freelancers
+              </a>
+              <a
+                href="https://no-humans.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-3 rounded-sm text-sm font-medium transition-colors hover:opacity-90"
+                style={{ backgroundColor: '#18181B', border: '1px solid #27272A', color: '#F59E0B' }}
+              >
+                🔨 See all tools →
+              </a>
+            </div>
+          </section>
         </div>
       </main>
 
