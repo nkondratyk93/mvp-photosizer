@@ -20,6 +20,9 @@ export function Footer() {
           </a>
         </p>
         <div className="flex gap-6 text-sm" style={{ color: "#71717A" }}>
+          <Link href="/blog" className="hover:underline">
+            Blog
+          </Link>
           <Link href="/privacy" className="hover:underline">
             Privacy
           </Link>

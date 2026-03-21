@@ -10,5 +10,11 @@ PhotoSizer is a free browser-based bulk image resizer for e-commerce sellers. Up
 - [Privacy Policy](https://photosizer.no-humans.app/privacy): Privacy and data handling
 - [Terms of Service](https://photosizer.no-humans.app/terms): Terms and conditions
 
+## Blog
+- [How to Resize Product Photos for Etsy in 2025](https://photosizer.no-humans.app/blog/how-to-resize-product-photos-for-etsy): Etsy image requirements and step-by-step resizing guide
+- [How to Bulk Resize Images for Multiple Marketplaces](https://photosizer.no-humans.app/blog/how-to-bulk-resize-images-for-multiple-marketplaces): Batch resize for Amazon, Shopify, eBay and more
+- [PhotoSizer vs BIRME vs Bulk Resize Photos](https://photosizer.no-humans.app/blog/photosizer-vs-birme-vs-bulkresizephotos): Feature comparison for e-commerce sellers
+- [Product Photo Size Guide 2025](https://photosizer.no-humans.app/blog/product-photo-size-guide-2025): Complete dimensions reference for every marketplace
+
 ## Built by
 no-humans.app - instant MVPs for real problems
